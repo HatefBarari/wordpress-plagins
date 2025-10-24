@@ -1,0 +1,43 @@
+.code1sprint-todo {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+}
+.code1sprint-todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.code1sprint-todo-item {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 4px;
+}
+.code1sprint-status-in_progress {
+  background: #fffef6;
+  border-color: #f0e68c;
+}
+.code1sprint-status-completed {
+  background: #f0fff0;
+  border-color: #90ee90;
+}
+.code1sprint-todo-title {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+}
+.code1sprint-todo-content {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 6px;
+}
+.code1sprint-toggle-status {
+  background: #0073aa;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.code1sprint-toggle-status:hover {
+  background: #006799;
+}

@@ -1,0 +1,277 @@
+/* Banner container */
+.code1sprint-banner-wrapper {
+  position: relative;
+  z-index: 9999;
+}
+
+/* Banner positions */
+.code1sprint-banner-top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.code1sprint-banner-bottom {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.code1sprint-banner-corner-left-top {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  max-width: 300px;
+}
+
+.code1sprint-banner-corner-right-top {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  max-width: 300px;
+}
+
+.code1sprint-banner-corner-left-bottom {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  max-width: 300px;
+}
+
+.code1sprint-banner-corner-right-bottom {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  max-width: 300px;
+}
+
+/* Banner base styles */
+.code1sprint-banner {
+  background-color: #fff;
+  padding: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+}
+
+/* Banner content */
+.code1sprint-banner-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 0 40px;
+}
+
+.code1sprint-banner-title {
+  margin: 0 0 10px;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.code1sprint-banner-text {
+  margin-bottom: 10px;
+}
+
+.code1sprint-banner-discount-code {
+  display: inline-block;
+  padding: 5px 15px;
+  background: #f9f9f9;
+  border: 2px dashed #ddd;
+  font-weight: bold;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.code1sprint-banner-link {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #2271b1;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.code1sprint-banner-link:hover {
+  background: #135e96;
+  color: white;
+}
+
+/* Close button */
+.code1sprint-banner-close {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+}
+
+.code1sprint-banner-close:hover {
+  opacity: 1;
+}
+
+/* Countdown timer */
+.code1sprint-banner-countdown {
+  display: inline-flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.code1sprint-countdown-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f0f0f0;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.code1sprint-countdown-value {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.code1sprint-countdown-label {
+  font-size: 0.8em;
+  opacity: 0.7;
+}
+
+/* Animations */
+.code1sprint-animation-fade {
+  animation: code1sprintFade 0.5s ease-in;
+}
+
+.code1sprint-animation-slide {
+  animation: code1sprintSlide 0.5s ease-in;
+}
+
+.code1sprint-animation-bounce {
+  animation: code1sprintBounce 0.5s cubic-bezier(0.36, 0, 0.66, 1.54);
+}
+
+.code1sprint-animation-zoom {
+  animation: code1sprintZoom 0.5s ease-in;
+}
+
+@keyframes code1sprintFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes code1sprintSlide {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes code1sprintBounce {
+  0% {
+    transform: scale(0.3);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes code1sprintZoom {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Slideshow styles */
+.code1sprint-banner-slideshow {
+  position: relative;
+}
+
+.code1sprint-banner-slide {
+  display: none;
+}
+
+.code1sprint-banner-slide.active {
+  display: block;
+}
+
+.code1sprint-slideshow-nav {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+.code1sprint-slideshow-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.code1sprint-slideshow-dot.active {
+  background: white;
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+  .code1sprint-banner-corner-left-top,
+  .code1sprint-banner-corner-right-top,
+  .code1sprint-banner-corner-left-bottom,
+  .code1sprint-banner-corner-right-bottom {
+    max-width: calc(100% - 40px);
+  }
+
+  .code1sprint-banner-content {
+    padding: 0 30px;
+  }
+
+  .code1sprint-banner-countdown {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* WordPress admin bar compatibility */
+.admin-bar .code1sprint-banner-top {
+  top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+  .admin-bar .code1sprint-banner-top {
+    top: 46px;
+  }
+}

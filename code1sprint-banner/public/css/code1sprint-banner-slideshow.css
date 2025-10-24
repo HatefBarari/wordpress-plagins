@@ -1,0 +1,57 @@
+/* Slideshow specific styles */
+.code1sprint-banner-slideshow {
+  position: relative;
+}
+
+.code1sprint-banner-slide {
+  display: none;
+  animation: code1sprintSlide 0.5s ease-in;
+}
+
+.code1sprint-banner-slide.active {
+  display: block;
+}
+
+/* Navigation dots */
+.code1sprint-slideshow-nav {
+  position: absolute;
+  bottom: -25px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding: 5px 0;
+}
+
+.code1sprint-slideshow-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 4px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.code1sprint-slideshow-dot.active {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Slide transitions */
+@keyframes code1sprintSlide {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .code1sprint-slideshow-nav {
+    bottom: -20px;
+  }
+}
